@@ -1,1 +1,3 @@
-Welcome to the momobot wiki!
+# Welcome to the momobot wiki!
+
+## [Getting Started](https://github.com/bjm021/momobot/wiki/Getting-started)
