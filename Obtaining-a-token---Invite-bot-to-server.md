@@ -13,7 +13,7 @@
 - Open the page of your Application
 - Go to the `OAuth2` section
 - Scroll down to the `scopes` section
-- Under scopes select bot and copy the url beneath the scope section
+- Under `scopes` select `bot` and copy the url beneath the scope section
 - Open the URL in a web browser 
 - Select the server on which to invite the bot 
 - Confirm the procedure and et voila 
