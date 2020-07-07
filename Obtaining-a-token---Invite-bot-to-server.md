@@ -6,7 +6,7 @@
 	- Confirm the creation of the bot account
 - (Optional) Give the Bot a name and avatar
 - You can get your token by clicking on the `Copy` button under the Token section
-	-	If you accidentally give your token to someone else I strongly recommend you to regenerate it sins it gives access to the complete bot account and subsequently all servers on which this account is registered.
+	-	If you accidentally give your token to someone else I strongly recommend you to regenerate it since it gives access to the complete bot account and subsequently all servers on which this account is registered.
 
 ## Inviting bot to server
 - Visit [http://discord.com/developers/applications](http://discord.com/developers/applications)
@@ -17,3 +17,5 @@
 - Open the URL in a web browser 
 - Select the server on which to invite the bot 
 - Confirm the procedure and et voila 
+ 
+> **Note:** You can invite bots to servers in which you are **admin** .
