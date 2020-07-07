@@ -3,7 +3,7 @@
 ## Setup
 - Before starting set up a Discord bot Account (You can follow [these](https://github.com/bjm021/momobot/wiki/Obtaining-a-token---Invite-bot-to-server) instructions)
 - Download the compiled binary file from the [latest release](https://github.com/bjm021/momobot/releases/latest)
-- Run the Jar vile for the first time using `java -jar momobot.jar`
+- Run the Jar file for the first time using `java -jar momobot.jar`
 	- This will create a sample config file throw an error because no bot token is set
 - Edit the `config.json` file and add the Bot Token of your Bot account
 - Add your user id under the admin section
