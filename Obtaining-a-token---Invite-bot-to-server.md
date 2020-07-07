@@ -14,6 +14,8 @@
 - Go to the `OAuth2` section
 - Scroll down to the `scopes` section
 - Under `scopes` select `bot` and copy the url beneath the scope section
+- Under `Bot Permissions` you may select Administrator or any other role that fits your bot
+>It is **recommended to use Administrator** (since this is OpenSource you can check the code) and if you don't select Administrator and don't choose the right options the bot **won't work**
 - Open the URL in a web browser 
 - Select the server on which to invite the bot 
 - Confirm the procedure and et voila 
