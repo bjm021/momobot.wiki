@@ -22,7 +22,8 @@
 
 ## Commands
 To learn more about the command use the `-help` command
-A Wiki page will be added later
+
+Alternatively [here](https://bjm021.github.io/momobot/)
 
 ## Common Issues
 Comming soon
